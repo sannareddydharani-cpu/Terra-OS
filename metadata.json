@@ -1,0 +1,6 @@
+{
+  "name": "TerraOS",
+  "description": "A startup mission control dashboard for planet Earth. Citizens complete real-world environmental campaigns, earn UPI cash prizes, trigger cascades simulations, and generate robust verified impact reports.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
